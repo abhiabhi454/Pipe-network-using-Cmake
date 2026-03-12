@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Abhishek\Desktop\Pipeflow\build\CMakeFiles\f1bd54f07d7c712767502ce19d596443\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{733EE34C-82E9-3F35-A84C-E855CCD7168A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
